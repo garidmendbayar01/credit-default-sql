@@ -61,7 +61,6 @@ src/build_and_explore.py          loads CSV into DuckDB, runs both SQL files, sa
 src/model.py                      split, models, evaluation, charts -> results/, figures/
 src/make_summary.py               writes results/RESULTS_SUMMARY.md and the results section above
 run_all.py                        runs everything
-docs/interview_qa.md              likely interview questions and answers
 ```
 
 ## How to run
