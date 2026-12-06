@@ -1,0 +1,13 @@
+purpose,n_loans,default_rate
+small_business,6163,0.2251
+moving,4139,0.195
+house,2316,0.1826
+medical,6380,0.1726
+other,30553,0.1639
+vacation,3990,0.1589
+debt_consolidation,337538,0.147
+major_purchase,11198,0.1309
+wedding,1174,0.1269
+home_improvement,33553,0.1253
+car,5914,0.1194
+credit_card,145936,0.1171

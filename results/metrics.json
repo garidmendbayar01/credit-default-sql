@@ -1,0 +1,136 @@
+{
+  "data": {
+    "n_total": 589249,
+    "n_train": 306462,
+    "n_test": 282787,
+    "train_years": "2012-2014",
+    "test_year": 2015,
+    "default_rate_train": 0.13246666797188558,
+    "default_rate_test": 0.14883640337073487
+  },
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.6845176470350776,
+      "pr_auc": 0.25837987337531104,
+      "brier": 0.12030631029930684,
+      "log_loss": 0.3947893675872995
+    },
+    "gbm": {
+      "roc_auc": 0.695821875277964,
+      "pr_auc": 0.2728049189744162,
+      "brier": 0.11924436705315172,
+      "log_loss": 0.39093718686949186
+    },
+    "gbm_class_weighted": {
+      "roc_auc": 0.6959527082917127,
+      "pr_auc": 0.27325993193714526,
+      "brier": 0.21407549323547742,
+      "log_loss": 0.613293634081066
+    },
+    "gbm_no_lc_grade_or_rate": {
+      "roc_auc": 0.6716563410343773,
+      "pr_auc": 0.2504654500518258,
+      "brier": 0.12098711647986131,
+      "log_loss": 0.3977263186577359
+    },
+    "LEAKAGE_DEMO_do_not_use": {
+      "roc_auc": 0.9977421873189745,
+      "pr_auc": 0.99264069057255,
+      "brier": 0.006920060681055625,
+      "log_loss": 0.030217502856224855
+    }
+  },
+  "gbm_iterations_used": 333,
+  "policy_reject_riskiest_20pct_gbm": {
+    "score_cutoff": 0.19566756401429583,
+    "confusion_matrix": {
+      "true_neg_good_approved": 200350,
+      "false_pos_good_rejected": 40348,
+      "false_neg_bad_approved": 25879,
+      "true_pos_bad_rejected": 16210
+    },
+    "default_rate_approved": 0.11439293812906391,
+    "default_rate_if_approve_all": 0.14883640337073487,
+    "pct_of_defaults_caught": 0.3851362588799924,
+    "pct_of_good_borrowers_rejected": 0.1676291452359388
+  },
+  "top_features_gbm": [
+    {
+      "feature": "sub_grade_num",
+      "auc_drop": 0.06537625049315872
+    },
+    {
+      "feature": "addr_state",
+      "auc_drop": 0.0070910221747196855
+    },
+    {
+      "feature": "fico_pct_rank_in_month",
+      "auc_drop": 0.006887090431107579
+    },
+    {
+      "feature": "dti",
+      "auc_drop": 0.005838104236631854
+    },
+    {
+      "feature": "open_acc",
+      "auc_drop": 0.005625949558573058
+    },
+    {
+      "feature": "home_ownership",
+      "auc_drop": 0.004306164337972855
+    },
+    {
+      "feature": "emp_length_yrs",
+      "auc_drop": 0.0038044614100317307
+    },
+    {
+      "feature": "int_rate",
+      "auc_drop": 0.0035956695028176076
+    }
+  ],
+  "logit_selected_odds_ratios": [
+    {
+      "term": "fico_mid",
+      "odds_ratio": 0.8374169517243024,
+      "or_ci_low": 0.8232149564879682,
+      "or_ci_high": 0.8518639578986708
+    },
+    {
+      "term": "log_annual_inc",
+      "odds_ratio": 0.9192051203568536,
+      "or_ci_low": 0.8944015610276029,
+      "or_ci_high": 0.9446965324160264
+    },
+    {
+      "term": "dti",
+      "odds_ratio": 1.121709283671584,
+      "or_ci_low": 1.1091291809367851,
+      "or_ci_high": 1.1344320740098994
+    },
+    {
+      "term": "inq_last_6mths",
+      "odds_ratio": 1.1035813044093288,
+      "or_ci_low": 1.0917618093870092,
+      "or_ci_high": 1.1155287581689677
+    },
+    {
+      "term": "loan_to_income",
+      "odds_ratio": 1.176746735541623,
+      "or_ci_low": 1.1468297164839496,
+      "or_ci_high": 1.2074441913253702
+    },
+    {
+      "term": "grade=B",
+      "odds_ratio": 1.5468487627208305,
+      "or_ci_low": 1.482247676651594,
+      "or_ci_high": 1.6142653703706114
+    },
+    {
+      "term": "grade=D",
+      "odds_ratio": 2.7889088900783636,
+      "or_ci_low": 2.650416109670397,
+      "or_ci_high": 2.934638364436064
+    }
+  ],
+  "runtime_seconds": 76.8
+}

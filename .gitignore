@@ -1,0 +1,7 @@
+data/
+*.duckdb
+*.duckdb.wal
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
